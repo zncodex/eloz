@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>Download</strong></a> ·
+  <a href="../../releases/latest/download/eloz-windows-x64.zip"><strong>Download</strong></a> ·
   <a href="#why-eloz">Why eloz</a> ·
   <a href="#install">Install</a> ·
   <a href="#controls">Controls</a> ·
@@ -92,7 +92,7 @@ The interface is available in English, German, French, Spanish, Italian and Port
 
 ## Install
 
-1. Download `eloz-windows-x64.zip` from the [latest release](../../releases/latest).
+1. Download [`eloz-windows-x64.zip`](../../releases/latest/download/eloz-windows-x64.zip).
 2. Unpack it into a folder of its own, for example `C:\eloz`.
 3. Start `eloz.exe`. The first start downloads Android 17 (1.0 GB) into the same folder.
 4. Drop a game onto the window. eloz installs `.apk`, `.apks`, `.apkm` and `.xapk` files.
