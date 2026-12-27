@@ -1,0 +1,37 @@
+name: Something does not work
+description: Android does not start, a game fails, or the window does something wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you expect, and what did you see?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You find it in Settings > Info.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      description: Windows version, processor, graphics card and RAM.
+      placeholder: Windows 11, Ryzen 5 5600, RTX 3060, 16 GB
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game or app
+      description: Name and version, if it happens in one.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `data-aosp\logs\engine.log` into this field. It can contain folder names from your PC, so look through it first.

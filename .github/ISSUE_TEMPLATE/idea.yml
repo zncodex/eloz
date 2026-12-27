@@ -1,0 +1,11 @@
+name: Idea
+description: Something that would make the emulator better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Tell us what you want to reach. A picture helps.
+    validations:
+      required: true
