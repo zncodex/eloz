@@ -284,7 +284,8 @@ Something else? [Open an issue](../../issues/new/choose).
 No account, and nothing about you, your PC or your games is sent to us. Version 1.0.0 has no usage statistics and does not
 look for updates by itself.
 
-The app goes online to download Android 17 from GitHub at the first start, and Firefox from Mozilla if you ask for it.
+The app goes online to download Android 17 from GitHub at the first start. Only when you ask for it, it also gets
+Firefox from Mozilla or looks on GitHub for a new version.
 Android and the apps inside it can use the internet on their own, under their own privacy policies.
 
 ## License
