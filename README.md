@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/eloz-windows-x64.zip"><img src="images/download.svg" alt="Download for Windows" width="300"></a>
+  <a href="../../releases/download/v1.0.0/eloz-1.0.0-windows-x64.zip"><img src="images/download.svg" alt="Download for Windows" width="300"></a>
 </p>
 
 <p align="center">
@@ -75,7 +75,7 @@ Reading the clock got quicker too. It went from 11 µs to **0.03 µs**. [Every c
 
 ## Get started
 
-1. **Download** [`eloz-windows-x64.zip`](../../releases/latest/download/eloz-windows-x64.zip) and unpack it into a folder of its own, for example `C:\eloz`.
+1. **Download** [`eloz-1.0.0-windows-x64.zip`](../../releases/download/v1.0.0/eloz-1.0.0-windows-x64.zip) and unpack it into a folder of its own, for example `C:\eloz`.
 2. **Open** `eloz.exe`. The first time, it downloads Android 17 (1.2 GB), checks every byte and sets everything up.
 3. **Drop** a game onto the window: `.apk`, `.apks`, `.apkm` or `.xapk`. Play.
 
@@ -307,6 +307,6 @@ versions may show ads or cost money, as the license says.
 
 <h2 align="center">Your keyboard is waiting.</h2>
 
-<p align="center"><a href="../../releases/latest/download/eloz-windows-x64.zip"><img src="images/download.svg" alt="Download for Windows" width="300"></a></p>
+<p align="center"><a href="../../releases/download/v1.0.0/eloz-1.0.0-windows-x64.zip"><img src="images/download.svg" alt="Download for Windows" width="300"></a></p>
 
 <p align="center"><sub>In Albanian, <strong>e loz</strong> means “I’m playing it”. © 2026 zncodex</sub></p>
