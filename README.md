@@ -112,8 +112,9 @@ normal app that you can uninstall at any time.
 <summary><strong>Update or remove</strong></summary>
 <br>
 
-**Update:** Turn on **Check for new versions** in **Settings > Info**, and the home screen tells you when there is one.
-Download it, close the app and replace `eloz.exe`. Your games and settings are in the `data-aosp` folder and stay.
+**Update:** Download the [latest version](../../releases/latest), close the app and replace `eloz.exe`. Your games and
+settings are in the `data-aosp` folder and stay. To hear about new versions, choose **Watch > Custom > Releases** at the
+top of this page.
 
 **Remove:** Delete the folder. It holds Android, your games and all settings.
 
@@ -280,27 +281,11 @@ Something else? [Open an issue](../../issues/new/choose).
 
 ## Privacy
 
-No account, and no usage data leaves your PC unless you say yes. Usage statistics and update checks are separate and off by default,
-and **everything works the same without them**.
+No account, and nothing about you, your PC or your games is sent to us. Version 1.0.0 has no usage statistics and does not
+look for updates by itself.
 
-<details>
-<summary><strong>What is sent if you say yes</strong></summary>
-<br>
-
-- **Once:** The date and time of your yes and the version of the text you agreed to, as a record of the consent.
-- **At most once a day, at a later start:** CPU and GPU model, a RAM range (up to 8 GB, over 8 through 16 GB, or over
-  16 GB) and how long the window was in front (under 15, 15–59, 60–119 or 120+ minutes).
-
-The question and the settings show the models and the RAM range that your PC would send. Unrecognized models fall back to
-a brand or "other". A rare hardware combination may make your PC more recognizable. The server sees the IP address of the
-connection and can infer your country.
-
-No game names, dates, serial numbers, installation IDs or session IDs are in the report, and the record has no ID either.
-Turning off sharing clears pending statistics. What was sent cannot be looked up by installation. If you have an old
-installation ID, **Delete old statistics** sends it to request deletion of earlier statistics. Update checks compare the
-versions on your PC.
-
-</details>
+The app goes online to download Android 17 from GitHub at the first start, and Firefox from Mozilla if you ask for it.
+Android and the apps inside it can use the internet on their own, under their own privacy policies.
 
 ## License
 
