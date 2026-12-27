@@ -150,8 +150,8 @@ You understand and agree that, to provide its features, the Software:
      directly and intensively, including the hardware virtualization feature
      of Windows (Windows Hypervisor Platform);
 
-  b) stores its data in the "data" (or "data-aosp") and "apps" folders next
-     to eloz.exe, which may grow to several gigabytes;
+  b) stores its data in the "data-aosp" and "apps" folders next to eloz.exe,
+     which may grow to several gigabytes;
 
   c) while Android is running, may raise the priority of its own processes,
      adjust the Windows timer resolution, keep the computer awake, and switch
